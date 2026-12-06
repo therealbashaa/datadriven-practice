@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_puma_3154), committ
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Medium | 2026-12-01 |
-| [Batch Records](./practice/python/batch-records) | Python | Medium | 2026-11-26 |
+| [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-11-26 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-17 |
 
 <!-- datadriven:index:end -->
